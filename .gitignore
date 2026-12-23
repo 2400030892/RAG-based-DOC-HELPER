@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local model and OCR data
+.embeddings/
+.vision-ocr
+*.gguf
+*.onnx
+*.traineddata
+
+# Credentials and machine-specific files
+.env
+.env.*
+.DS_Store
+*.log
+
+# Documents are loaded locally. Only the project-created sample is committed.
+*.pdf
+!sample-os.pdf
+*.doc
+*.docx
